@@ -233,5 +233,5 @@ Copyright © 2026 **AmbasaS2**
 
 Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
-See [LICENSE](LICENSE) and [NOTICE.txt](NOTICE.txt). Original Notion distribution: [iRiver Theme v2.1](https://app.notion.com/p/3a1a96b06fd48055b696e946f5ebe3b8).
+See [LICENSE](LICENSE) and [NOTICE.txt](NOTICE.txt). Original Notion distribution: iRiver Theme v2.1.
 
