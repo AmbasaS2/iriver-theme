@@ -2,10 +2,8 @@
 
 ## v2.1.1 maintenance (2026-12-02)
 
-- Preserve the original theme layout, settings, palettes, icons and documentation screenshots.
-- Limit native selection and drag suppression to the character, chat, group and persona lorebook controls, preserving intentional drag and the native long-press handler. Preserve the original button dimensions and wrapping on touch screens.
-- Scope generic control, drawer and message styles to native/shared UI surfaces with zero-specificity ancestors; keep native popup, slider and scrollbar styling. Improve narrow message header wrapping and chat/composer flex sizing.
-- Rebuild all 24 JSON variants and 13 ZIPs. Checked source/package consistency and Chromium computed styles against SillyTavern 1.19.1 source markup; physical touch and live extension integration remain unverified.
+- Prevent native selection, image drag and touch callouts on the character lorebook globe only. Preserve the original button size, layout, click/long-press handler, theme settings and all other CSS.
+- Rebuilt all 24 JSON variants and 13 download ZIPs. Physical-device long-press confirmation pending.
 
 ## v2.1.1 — iPad portrait top-bar width (2026-11-17)
 
