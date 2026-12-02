@@ -12,7 +12,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <a href="assets/overview-v2.1.1.png"><img src="assets/overview-v2.1.1.png" alt="Fog Gray Highlighter chat and composer in iRiver v2.1.1" width="860"></a>
+  <a href="assets/overview-v2.1.1.png"><img src="assets/overview-v2.1.1.png" alt="Lorebook link dialog in Fog Gray Highlighter" width="390"></a>
 </p>
 
 ## 📥 Downloads
@@ -225,7 +225,7 @@ The original release warmly thanks the creators/contributors behind **Persistent
 
 위의 **UI tour**를 펼치면 노션에 게시했던 OpenAI, 연결 프로필, 고급 서식, 사용자 설정, 월드 인포, 배경, 확장, 캐릭터 관리 화면을 확인할 수 있어.
 
-v2.1.1의 [채팅창](assets/overview-v2.1.1.png)과 [캐릭터 관리](assets/guide/characters-v2.1.1.png)는 포그 그레이 형광펜 버전으로 볼 수 있어.
+v2.1.1의 [로어북 연결 창](assets/overview-v2.1.1.png)과 [캐릭터 관리](assets/guide/characters-v2.1.1.png)는 포그 그레이 형광펜 버전으로 볼 수 있어.
 
 ## 💛 감사 크레딧
 
