@@ -12,7 +12,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <a href="assets/overview.jpeg"><img src="assets/overview.jpeg" alt="iRiver Theme interface overview" width="860"></a>
+  <a href="assets/overview-v2.1.1.png"><img src="assets/overview-v2.1.1.png" alt="Fog Gray Highlighter chat and composer in iRiver v2.1.1" width="860"></a>
 </p>
 
 ## 📥 Downloads
@@ -136,12 +136,14 @@ Each pair has the same base color palette; the dialogue CSS differs.
 
 **Already using custom CSS?** Save your current CSS separately before switching themes. The original Notion release recommends the **Persistent-Custom-CSS** extension for retaining your own customization. Third-party community CSS collections and font-extension assets are not redistributed with these themes.
 
-**Updating:** New commits on GitHub do **not** automatically replace themes you already imported into SillyTavern. Download and import the updated JSON when you want the new version. The download links remain the same.
+**Updating:** New commits on GitHub do **not** automatically replace themes you already imported into SillyTavern. Download and import the updated JSON. If the theme name is already in your list, change the JSON’s `name` before importing. The download links remain the same.
+
+In **Character Management**, press and hold the globe on a touch screen to open the lorebook link dialog. With a mouse, Shift-click or Alt-click the globe. The v2.1.1 maintenance update improves touch targets and narrow-screen layouts in SillyTavern’s built-in UI.
 
 ## 🧭 UI tour
 
 <details>
-<summary>Expand the original v2.1 screenshots of SillyTavern settings and menus</summary>
+<summary>Expand screenshots of SillyTavern settings and menus</summary>
 
 <p><strong>OpenAI tab</strong><br><a href="assets/guide/openai-tab.jpeg"><img src="assets/guide/openai-tab.jpeg" alt="OpenAI tab" width="710"></a></p>
 <p><strong>Connection Profiles</strong><br><a href="assets/guide/connection-profiles.jpeg"><img src="assets/guide/connection-profiles.jpeg" alt="Connection Profiles" width="710"></a></p>
@@ -151,7 +153,7 @@ Each pair has the same base color palette; the dialogue CSS differs.
 <p><strong>World Info (with Lorebook Manager)</strong><br><a href="assets/guide/lorebook-manager.jpeg"><img src="assets/guide/lorebook-manager.jpeg" alt="World Info (with Lorebook Manager)" width="710"></a></p>
 <p><strong>Backgrounds</strong><br><a href="assets/guide/backgrounds.jpeg"><img src="assets/guide/backgrounds.jpeg" alt="Backgrounds" width="710"></a></p>
 <p><strong>Extensions</strong><br><a href="assets/guide/extensions.jpeg"><img src="assets/guide/extensions.jpeg" alt="Extensions" width="710"></a></p>
-<p><strong>Character Management</strong><br><a href="assets/guide/characters.jpeg"><img src="assets/guide/characters.jpeg" alt="Character Management" width="710"></a></p>
+<p><strong>Character Management</strong><br><a href="assets/guide/characters-v2.1.1.png"><img src="assets/guide/characters-v2.1.1.png" alt="Fog Gray Character Management with the lorebook globe" width="390"></a></p>
 
 </details>
 
@@ -215,11 +217,15 @@ The original release warmly thanks the creators/contributors behind **Persistent
 
 **기존에 커스텀 CSS를 많이 사용한다면:** 테마를 바꾸기 전에 사용 중인 CSS를 별도로 보관해 둬. 노션 공개본에서는 **Persistent-Custom-CSS** 확장을 이용해 기존 커스텀 환경을 보존하는 방법을 권장했어. 다른 제작자의 CSS나 폰트 확장 자료는 이 배포본에 무단 포함하지 않았어.
 
-**업데이트에 관해:** GitHub 파일을 수정해도 이미 실리태번에 가져온 테마가 자동으로 바뀌지는 않아. 수정된 테마를 사용하려면 JSON을 다시 내려받아 가져와야 해. 대신 **GitHub 다운로드 주소는 그대로 유지**할 수 있으니, 노션에 파일을 매번 다시 올릴 필요는 없어.
+**업데이트에 관해:** GitHub 파일을 수정해도 이미 실리태번에 가져온 테마가 자동으로 바뀌지는 않아. 수정된 JSON을 다시 내려받아 가져와 줘. 같은 이름이 이미 목록에 있으면 가져오기 전에 JSON 안의 `name`을 바꿔 줘. 대신 **GitHub 다운로드 주소는 그대로 유지**할 수 있으니, 노션에 파일을 매번 다시 올릴 필요는 없어.
+
+**캐릭터 관리**의 지구본을 터치 화면에서 꾹 누르거나, 마우스에선 Shift나 Alt를 누른 채 클릭하면 로어북 연결 창이 열려. v2.1.1 유지보수로 실리태번 기본 UI의 터치 영역이랑 좁은 화면 배치도 다듬었어.
 
 ## 🧭 테마 투어
 
 위의 **UI tour**를 펼치면 노션에 게시했던 OpenAI, 연결 프로필, 고급 서식, 사용자 설정, 월드 인포, 배경, 확장, 캐릭터 관리 화면을 확인할 수 있어.
+
+v2.1.1의 [채팅창](assets/overview-v2.1.1.png)과 [캐릭터 관리](assets/guide/characters-v2.1.1.png)는 포그 그레이 형광펜 버전으로 볼 수 있어.
 
 ## 💛 감사 크레딧
 
