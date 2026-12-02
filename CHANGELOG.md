@@ -4,7 +4,7 @@
 
 - Kept the 12 palettes and both dialogue styles. All 24 themes still import as self-contained SillyTavern JSON files.
 - Gave the character-panel lorebook buttons larger touch targets. Suppressed native selection, drag and callouts on character, chat, group and persona lorebook buttons and the enabled swipe counter. Guarded character list long presses from native callouts and avatar image dragging on touch screens. SillyTavern still handles tap, long press and modifier-click.
-- Expanded top-bar icon hit areas on touch screens and let the chat flex around the composer as the layout viewport changes. Preserved the hidden composer placeholder and restored keyboard focus rings on native controls.
+- Expanded top-bar icon hit areas on touch screens and let the chat flex around the composer as the layout viewport changes. Preserved the hidden composer placeholder and restored keyboard focus rings on native controls. Scoped the top-bar rules while retaining their original priority for user CSS.
 - Improved wrapping in narrow message headers and the reasoning toolbar, and applied the existing code-block treatment to reasoning text. Kept the native lorebook sort and fill-empty-title controls hidden.
 - Scoped generic form, drawer, avatar and scrollbar styles to the SillyTavern surfaces that use them, giving extension-owned overlays room to apply their own styles. The standalone character editor, completion prompt editor and character list scrollbar retain iRiver styling. Native bulk tag controls and bulk-dialog avatars retain their original styles.
 - Rebuilt the complete ZIP and all 12 color ZIPs with the existing filenames.
