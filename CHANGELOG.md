@@ -2,6 +2,11 @@
 
 ## v2.1.1 maintenance (2026-12-05)
 
+- Extend native text-selection, image-drag and touch-callout protection to touch-only settings and action buttons, lorebook controls, character/persona avatars and background thumbnails. Preserve the existing character globe rule and button feedback. Exclude known drag/sort/resize handles, draggable containers, editable fields, chat text and attached media; do not change pointer events or touch-action.
+- CSS only; no new scripts or event handlers. Representative Chromium desktop/touch fixture checks passed for protected and exempt elements, clicks and a synthetic long press. Real-device iOS/Android and third-party extension compatibility remain unverified. All 24 themes and 13 stable ZIPs synchronized.
+
+## v2.1.1 maintenance (2026-12-05)
+
 - Add palette-matched hover and pressed feedback to enabled buttons and top-bar/chat action icons. Mouse hover uses a 150ms transition (respecting reduced motion); touch uses momentary `:active` and native tap highlight without the new persistent hover rules. Keep selected filled-button styling, disabled controls, dimensions and existing theme settings intact.
 - CSS only; no scripts or event listeners. All 24 themes and 13 stable ZIPs updated. Representative Chromium mouse and touch-emulation checks passed; physical iOS and Android testing pending.
 
