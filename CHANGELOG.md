@@ -2,6 +2,12 @@
 
 ## v2.1.1 maintenance (2026-12-05)
 
+- Restrict soft keys to SillyTavern's conventional `.menu_button` class (including quick replies), rather than arbitrary HTML buttons, inputs or pagination items. Remove unqualified native button/input selectors from the new hover feedback as well. This restores independently styled extension controls, including Folio's names, memos, portraits and actions, without extension-specific exceptions.
+- Navigation drawer icons now respond by icon color and opacity only, with no added hover/press background; status warning colors are preserved. Retain existing composer feedback, mobile drag protection, and World Info auto-height (confirmed once in every variant). Avatar-control padding and HotSwap layout are unchanged.
+- Representative Plum Milk and Riddle Diary Chromium fixtures passed mouse/touch tests for native keys, quick replies, Folio-style and other independent controls, selected/disabled states and transparent navigation feedback. Actual installed SillyTavern and physical devices remain unverified. Rebuilt and checked all 24 theme JSONs and 13 ZIPs.
+
+## v2.1.1 maintenance (2026-12-05)
+
 - Give ordinary action buttons and settings icon buttons palette-derived soft-key faces, 6px corners, an inset 1px rim and a subtle lower lip. Preserve flat information surfaces, input fields, navigation/chat icons, tags and drag controls. Pressed keys use an inset top lip without moving or resizing; selected and disabled states remain visually distinct. Existing mobile drag protection and hover/tap feedback remain intact.
 - CSS only; no scripts or observers. Representative Plum Milk and Riddle Diary Chromium fixtures verified desktop hover/press, touch-mode forced pseudo-states and tap release, button dimensions, selected/disabled and excluded controls. Actual touch-press appearance and full SillyTavern/extension/device regression remain unverified. All 24 theme JSONs and 13 stable ZIPs synchronized.
 
