@@ -5,7 +5,7 @@
 - **12 color palettes** — 7 light / 5 dark
 - **2 dialogue styles per color** — Default Dialogue / Highlighter
 - **24 ready-to-import SillyTavern UI theme JSON files**
-- Original Notion release: **v2.1** · Latest maintenance fix: **v2.1.1** (scoped soft keys, icon-only tab feedback and mobile UI fixes)
+- Original Notion release: **v2.1** · Latest maintenance fix: **v2.1.1** (borderless soft keys including Quick Reply, icon-only tab feedback and mobile UI fixes)
 
 > This repository distributes **UI theme JSON files**, not a SillyTavern extension. Import a JSON under **User Settings → UI Theme → Import a theme file**.
 
@@ -168,7 +168,7 @@ The original release warmly thanks the creators/contributors behind **Persistent
 - **12가지 색상** — 라이트 7종, 다크 5종
 - **색상마다 2가지 대사 스타일** — 기본 대사 / 형광펜
 - **총 24개의 SillyTavern UI 테마 JSON**
-- 노션 공개본 **v2.1** 기반의 **v2.1.1** 유지보수판 (소프트 키 범위 수정·상단 탭 반응·모바일 UI 개선)
+- 노션 공개본 **v2.1** 기반의 **v2.1.1** 유지보수판 (빠른 답장을 포함한 무테 소프트 키·상단 탭 반응·모바일 UI 개선)
 
 이 저장소는 **실리태번 확장 프로그램이 아니라 UI 테마 파일 모음**이야. 확장 설치창에 GitHub 주소를 입력하는 방식이 아니라 **사용자 설정 → UI 테마 → 테마 파일 가져오기**를 사용해 줘.
 

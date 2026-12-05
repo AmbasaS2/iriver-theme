@@ -2,6 +2,11 @@
 
 ## v2.1.1 maintenance (2026-12-05)
 
+- Finalize the selected borderless soft-key design (option 3): a single 1px inset lower lip, palette-matched faces, and a reversed upper lip during press. Apply the same appearance to Quick Reply buttons, including their popout. Preserve selected and disabled state distinctions, all existing button scope exclusions, and navigation/composer icon feedback.
+- CSS-only visual change; no layout, palette, dialogue, mobile drag protection or extension changes. Chromium desktop/touch fixtures using Blueberry Cheesecake, Plum Milk and Riddle Diary passed checks for normal and Quick Reply keys, selected/disabled states, button geometry, hover/press, release and exempt controls. Full SillyTavern and physical-device testing remain unverified. All 24 theme JSONs and 13 ZIPs synchronized.
+
+## v2.1.1 maintenance (2026-12-05)
+
 - Restrict soft keys to SillyTavern's conventional `.menu_button` class (including quick replies), rather than arbitrary HTML buttons, inputs or pagination items. Remove unqualified native button/input selectors from the new hover feedback as well. This restores independently styled extension controls, including Folio's names, memos, portraits and actions, without extension-specific exceptions.
 - Navigation drawer icons now respond by icon color and opacity only, with no added hover/press background; status warning colors are preserved. Retain existing composer feedback, mobile drag protection, and World Info auto-height (confirmed once in every variant). Avatar-control padding and HotSwap layout are unchanged.
 - Representative Plum Milk and Riddle Diary Chromium fixtures passed mouse/touch tests for native keys, quick replies, Folio-style and other independent controls, selected/disabled states and transparent navigation feedback. Actual installed SillyTavern and physical devices remain unverified. Rebuilt and checked all 24 theme JSONs and 13 ZIPs.
