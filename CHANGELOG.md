@@ -2,6 +2,11 @@
 
 ## v2.1.1 maintenance (2026-12-05)
 
+- Give ordinary action buttons and settings icon buttons palette-derived soft-key faces, 6px corners, an inset 1px rim and a subtle lower lip. Preserve flat information surfaces, input fields, navigation/chat icons, tags and drag controls. Pressed keys use an inset top lip without moving or resizing; selected and disabled states remain visually distinct. Existing mobile drag protection and hover/tap feedback remain intact.
+- CSS only; no scripts or observers. Representative Plum Milk and Riddle Diary Chromium fixtures verified desktop hover/press, touch-mode forced pseudo-states and tap release, button dimensions, selected/disabled and excluded controls. Actual touch-press appearance and full SillyTavern/extension/device regression remain unverified. All 24 theme JSONs and 13 stable ZIPs synchronized.
+
+## v2.1.1 maintenance (2026-12-05)
+
 - Extend native text-selection, image-drag and touch-callout protection to touch-only settings and action buttons, lorebook controls, character/persona avatars and background thumbnails. Preserve the existing character globe rule and button feedback. Exclude known drag/sort/resize handles, draggable containers, editable fields, chat text and attached media; do not change pointer events or touch-action.
 - CSS only; no new scripts or event handlers. Representative Chromium desktop/touch fixture checks passed for protected and exempt elements, clicks and a synthetic long press. Real-device iOS/Android and third-party extension compatibility remain unverified. All 24 themes and 13 stable ZIPs synchronized.
 
