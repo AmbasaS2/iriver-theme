@@ -2,6 +2,11 @@
 
 ## v2.1.1 maintenance (2026-12-05)
 
+- Add palette-matched hover and pressed feedback to enabled buttons and top-bar/chat action icons. Mouse hover uses a 150ms transition (respecting reduced motion); touch uses momentary `:active` and native tap highlight without the new persistent hover rules. Keep selected filled-button styling, disabled controls, dimensions and existing theme settings intact.
+- CSS only; no scripts or event listeners. All 24 themes and 13 stable ZIPs updated. Representative Chromium mouse and touch-emulation checks passed; physical iOS and Android testing pending.
+
+## v2.1.1 maintenance (2026-12-05)
+
 - Let the open World Info drawer and its editor grow with their contents on mobile Apple WebKit (up to 1000px), instead of forcing a viewport-height panel. Preserve existing max-height, scrolling, desktop and non-WebKit-mobile CSS, palettes and dialogue styles.
 - Applied only within the existing Apple WebKit layout section of all 24 JSON variants; rebuilt all 13 stable download ZIPs. Physical-device visual testing pending.
 
