@@ -2,6 +2,7 @@
 
 ## v2.1.1 maintenance (2026-12-05)
 
+- Restore icon-only hover and press feedback for composer toolbar icons without gray background fills; keep Quick Reply soft keys, other controls and mobile drag protection unchanged.
 - Finalize the selected borderless soft-key design (option 3): a single 1px inset lower lip, palette-matched faces, and a reversed upper lip during press. Apply the same appearance to Quick Reply buttons, including their popout. Preserve selected and disabled state distinctions, all existing button scope exclusions, and navigation/composer icon feedback.
 - CSS-only visual change; no layout, palette, dialogue, mobile drag protection or extension changes. Chromium desktop/touch fixtures using Blueberry Cheesecake, Plum Milk and Riddle Diary passed checks for normal and Quick Reply keys, selected/disabled states, button geometry, hover/press, release and exempt controls. Full SillyTavern and physical-device testing remain unverified. All 24 theme JSONs and 13 ZIPs synchronized.
 
