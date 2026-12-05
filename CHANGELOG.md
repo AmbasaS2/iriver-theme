@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.1.1 maintenance (2026-12-05)
+
+- Let the open World Info drawer and its editor grow with their contents on mobile Apple WebKit (up to 1000px), instead of forcing a viewport-height panel. Preserve existing max-height, scrolling, desktop and non-WebKit-mobile CSS, palettes and dialogue styles.
+- Applied only within the existing Apple WebKit layout section of all 24 JSON variants; rebuilt all 13 stable download ZIPs. Physical-device visual testing pending.
+
 ## v2.1.1 maintenance (2026-12-02)
 
 - Prevent native selection, image drag and touch callouts on the character lorebook globe only. Preserve the original button size, layout, click/long-press handler, theme settings and all other CSS.
