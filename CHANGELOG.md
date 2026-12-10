@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.1 maintenance — restore compatibility fixes (2026-12-10)
+
+- Restore compatibility rules lost during the December 2 design restoration (commit `05442bde`, following `c278203f`): native character, group and persona lorebook controls suppress unintended selection, drag and touch callouts while excluding explicitly draggable controls; narrow chat headers wrap; chat and composer flex items may shrink without intrinsic minimum-size overflow.
+- Restore scoped native UI selectors for drawer icons, buttons, dropdowns, input controls, sliders, checkboxes, floating panels, section headings, message names and timestamps. Apply the same scoping to hover/press and soft-key feedback while retaining explicit Quick Reply support.
+- Keep the later touch-only protections, mobile WebKit fixes, theme-specific artwork and colors, current rounded corners, localized extension header, Quick Reply layout and both enabled timing defaults.
+- All 24 JSONs and 13 ZIPs updated together; source/ZIP payload, CRC and settings checks passed. Physical device and full installed SillyTavern rendering still need confirmation. Version unchanged.
+
 ## v2.1.1 maintenance — composer spacing (2026-12-10)
 
 - Reduce the native composer top padding from 6px to 3px, keeping both horizontal sides and the bottom unchanged.
