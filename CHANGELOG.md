@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.1 maintenance — Quick Reply (2026-12-10)
+
+- Compact native Quick Reply buttons in the bar and popout: 25px minimum height/width, 90% relative font size, rounded 6px corners, smaller padding and icon spacing. Ordinary sets use a 3px gap; colored sets keep their native spacing and color treatment. Preserve the existing soft-key effects.
+- Style context menus with the theme palette, visible group titles, subtle separators and no extra shadows. Only menus without expandable child items receive the 40vh/40dvh scroll limit, avoiding clipping nested menus. Keep the separate context expander and native click behavior, visibility, wrapping and positioning.
+- Nine isolated Chromium fixture cases (three viewport widths and three font sizes) passed size, spacing, corner, expander-click, visibility, leaf scrolling and branch overflow checks. Full SillyTavern and physical-device rendering remain unverified.
+- Update all 24 theme JSONs and 13 ZIPs together. Preserve all other theme settings; no version bump.
+
 ## v2.1.1 maintenance — extension header (2026-12-10)
 
 - Keep the Extensions heading on one line and allow localized toolbar controls to wrap instead of squeezing the heading vertically. Preserve native translation, font-family inheritance and user font scaling.
