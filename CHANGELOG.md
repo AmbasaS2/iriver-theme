@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.1 maintenance — restore compact UI (2026-12-10)
+
+- Restore the original intentional visibility rules for deprecated Extras API controls, manual slider input tips and sampler help, duplicate World Info headings, lorebook sorting and memo-backfill controls. Keep the native localized expand label; do not reintroduce hard-coded Korean text.
+- Give native Quick Reply buttons content-based width and single-line labels; wrap whole buttons rather than splitting short labels, and truncate exceptionally long labels within the available width.
+- Preserve all earlier compatibility fixes, rounded corners, spacing, palettes, icons and timing defaults. All other JSON settings unchanged.
+
 ## v2.1.1 maintenance — restore compatibility fixes (2026-12-10)
 
 - Restore compatibility rules lost during the December 2 design restoration (commit `05442bde`, following `c278203f`): native character, group and persona lorebook controls suppress unintended selection, drag and touch callouts while excluding explicitly draggable controls; narrow chat headers wrap; chat and composer flex items may shrink without intrinsic minimum-size overflow.
