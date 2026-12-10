@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.1 maintenance — composer spacing (2026-12-10)
+
+- Reduce the native composer top padding from 6px to 3px, keeping both horizontal sides and the bottom unchanged.
+- Remove redundant vertical margins/padding from the native Quick Reply bar and its ordinary button groups; retain 3px row spacing, existing button sizes, colored-set backing, popout behavior and native layout. No Custom Preset Manager selectors or third-party toggle integration.
+- Synchronize all 24 theme JSONs and 13 ZIPs. Exact CSS diff, existing settings, archive payloads and CRCs checked. Installed SillyTavern and device visual testing remain unverified.
+
 ## v2.1.1 maintenance — Quick Reply (2026-12-10)
 
 - Compact native Quick Reply buttons in the bar and popout: 25px minimum height/width, 90% relative font size, rounded 6px corners, smaller padding and icon spacing. Ordinary sets use a 3px gap; colored sets keep their native spacing and color treatment. Preserve the existing soft-key effects.
