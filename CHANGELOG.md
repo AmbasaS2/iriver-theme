@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.1.1 maintenance — show lorebook sorting (2026-12-10)
+
+- Restore the native lorebook entry sort dropdown so users can select ordering and custom drag sorting without another extension. The separate memo-backfill control remains hidden as before.
+- Preserve every other theme rule and JSON setting.
+
 ## v2.1.1 maintenance — restore compact UI (2026-12-10)
 
 - Restore the original intentional visibility rules for deprecated Extras API controls, manual slider input tips and sampler help, duplicate World Info headings, lorebook sorting and memo-backfill controls. Keep the native localized expand label; do not reintroduce hard-coded Korean text.
