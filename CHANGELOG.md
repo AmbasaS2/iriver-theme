@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.1 maintenance — extension header (2026-12-10)
+
+- Keep the Extensions heading on one line and allow localized toolbar controls to wrap instead of squeezing the heading vertically. Preserve native translation, font-family inheritance and user font scaling.
+- Verified 30 isolated Chromium layout cases across Korean, English and German labels, five widths (280–640px), and two font sizes. Full SillyTavern/device rendering remains unverified.
+- Synchronize all 24 theme JSONs and 13 download ZIPs; preserve all other settings.
+
 ## v2.1.1 maintenance (2026-12-10)
 
 - Unify softly rounded native control and lorebook-card corners (6px containers, 4px chips). Native prompt list retains its outline. Keep flat rows, independent lore library/device artwork and existing chat styling.
