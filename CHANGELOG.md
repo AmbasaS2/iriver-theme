@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.1 maintenance (2026-12-10)
+
+- Unify softly rounded native control and lorebook-card corners (6px containers, 4px chips). Native prompt list retains its outline. Keep flat rows, independent lore library/device artwork and existing chat styling.
+- Remove obsolete Chat Completion Tabs shadow/blur overrides and hard-coded Korean labels. Restore native localized labels, lorebook sorting/memo actions, sampler help and Extras API controls.
+- Scale the lorebook selector and composer persona controls with the user's font size. Limit generic input/slider/checkbox styling to native UI scopes or conventional native classes; restore visible focus indicators for affected controls.
+- Enable message generation timers and chat timestamps by default in all 24 variants. Other stored theme options are unchanged. All 13 download archives rebuilt and checked against their source payloads. Static/package checks only; full SillyTavern and physical-device visual testing remain unverified.
+
 ## v2.1.1 maintenance (2026-12-05)
 
 - Restore icon-only hover and press feedback for composer toolbar icons without gray background fills; keep Quick Reply soft keys, other controls and mobile drag protection unchanged.
