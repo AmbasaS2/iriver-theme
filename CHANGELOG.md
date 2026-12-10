@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.1 maintenance — targeted layout refinements (2026-12-10)
+
+- Improve scrolling in native Prompt Itemization dialogs and the prompt editor, without overriding unrelated extension dialogs.
+- Match the character editor's avatar-controls horizontal padding, scoped to the native character form.
+- Allow desktop side panels more height; leave mobile and moved panels unchanged.
+- Preserve all other CSS, visibility rules, palettes, theme settings, and lorebook sorting.
+
 ## v2.1.1 maintenance — show lorebook sorting (2026-12-10)
 
 - Restore the native lorebook entry sort dropdown so users can select ordering and custom drag sorting without another extension. The separate memo-backfill control remains hidden as before.
