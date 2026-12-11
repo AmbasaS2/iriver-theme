@@ -8,9 +8,11 @@
 
 ## English
 
-A rounded SillyTavern UI theme inspired by 2000s MP3 players. 12 colors, each with Default Dialogue and Highlighter variants.
+A rounded SillyTavern UI theme inspired by 2000s MP3 players. 14 colors, each with Default Dialogue and Highlighter variants.
 
-**Download:** [All colors / 24 JSON files (ZIP)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Complete.zip)
+**Download:** [All colors / 28 JSON files (ZIP)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Complete.zip)
+
+New monochrome colors: [Milk (Light)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Milk.zip) · [Ink (Dark)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Ink.zip).
 
 For individual colors and live previews, use the [theme guide](https://ambasas2.github.io/en/iriver-theme.html).
 
@@ -20,9 +22,11 @@ Import a JSON via **User Settings → UI Theme → Import a theme file**. This i
 
 ## 한국어
 
-2000년대 MP3 플레이어처럼 작고 동글동글한 실리태번 UI 테마입니다. 12가지 색상과 기본 대사, 형광펜 스타일을 제공합니다.
+2000년대 MP3 플레이어처럼 작고 동글동글한 실리태번 UI 테마입니다. 14가지 색상과 기본 대사, 형광펜 스타일을 제공합니다.
 
-**다운로드:** [전체 12색 / 24개 JSON (ZIP)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Complete.zip)
+**다운로드:** [전체 14색 / 28개 JSON (ZIP)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Complete.zip)
+
+새로운 무채색 테마: [밀크 (라이트)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Milk.zip) · [잉크 (다크)](https://raw.githubusercontent.com/AmbasaS2/iriver-theme/main/downloads/iRiver_Theme_Ink.zip).
 
 색상별 다운로드와 테마 체험은 [사용 설명서](https://ambasas2.github.io/ko/iriver-theme.html)에서 확인하세요.
 

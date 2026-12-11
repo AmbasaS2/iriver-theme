@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build stable ZIPs from the 24 iRiver theme JSONs. Original archives stay intact."""
+"""Build stable ZIPs from the 28 iRiver theme JSONs. Original archives stay intact."""
 from pathlib import Path
 from collections import defaultdict
 import argparse, json, os, zipfile
@@ -23,8 +23,8 @@ def collect():
                     break
             else:
                 raise ValueError("Unexpected JSON: " + str(path))
-    if len(colors) != 12 or any(set(group) != set(MODES) for group in colors.values()):
-        raise ValueError("Expected exactly 12 colors with 2 variants each")
+    if len(colors) != 14 or any(set(group) != set(MODES) for group in colors.values()):
+        raise ValueError("Expected exactly 14 colors with 2 variants each")
     return dict(sorted(colors.items()))
 
 
