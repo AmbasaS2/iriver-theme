@@ -5,6 +5,8 @@ from collections import defaultdict
 import argparse, json, os, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
+# Preserve existing raw JSON and archive URLs while exporting the current names.
+LABELS = {"Milk": "Light", "Ink": "Dark"}
 MODES = ("Default_Dialogue", "Highlighter")
 
 
@@ -31,7 +33,12 @@ def collect():
 def archive_entries(colors, color=None):
     files = ([colors[color][mode] for mode in MODES] if color else
              [colors[name][mode] for name in colors for mode in MODES])
-    return [(p.name, p.read_bytes()) for p in files] + [
+    def export_name(path):
+        for old, new in LABELS.items():
+            if path.name.startswith(f"iRiver_{old}_"):
+                return path.name.replace(f"iRiver_{old}_", f"iRiver_{new}_", 1)
+        return path.name
+    return [(export_name(p), p.read_bytes()) for p in files] + [
         (name, (ROOT / name).read_bytes()) for name in ("LICENSE", "NOTICE.txt")
     ]
 
@@ -54,6 +61,8 @@ def main():
     all_jobs = [("iRiver_Theme_Complete.zip", archive_entries(colors))] + [
         (f"iRiver_Theme_{name}.zip", archive_entries(colors, name)) for name in colors
     ]
+    all_jobs.extend((f"iRiver_Theme_{label}.zip", archive_entries(colors, key))
+                    for key, label in LABELS.items())
     dest.mkdir(exist_ok=True)
     for name, expected in all_jobs:
         path = dest / name
