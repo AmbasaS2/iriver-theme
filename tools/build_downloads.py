@@ -38,7 +38,7 @@ def archive_entries(colors, color=None):
             if path.name.startswith(f"iRiver_{old}_"):
                 return path.name.replace(f"iRiver_{old}_", f"iRiver_{new}_", 1)
         return path.name
-    return [(export_name(p), p.read_bytes()) for p in files] + [
+    return [("🎧 " + export_name(p), p.read_bytes()) for p in files] + [
         (name, (ROOT / name).read_bytes()) for name in ("LICENSE", "NOTICE.txt")
     ]
 
