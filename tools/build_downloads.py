@@ -38,7 +38,13 @@ def archive_entries(colors, color=None):
             if path.name.startswith(f"iRiver_{old}_"):
                 return path.name.replace(f"iRiver_{old}_", f"iRiver_{new}_", 1)
         return path.name
-    return [("🎧 " + export_name(p), p.read_bytes()) for p in files] + [
+    def theme_entry(path):
+        data = path.read_bytes()
+        icon, sep, _ = json.loads(data)["name"].partition(" iRiver ")
+        if not sep or not icon or " " in icon:
+            raise ValueError("Missing palette icon: " + path.name)
+        return (icon + " " + export_name(path), data)
+    return [theme_entry(p) for p in files] + [
         (name, (ROOT / name).read_bytes()) for name in ("LICENSE", "NOTICE.txt")
     ]
 
